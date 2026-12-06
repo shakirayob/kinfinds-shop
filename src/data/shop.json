@@ -1,0 +1,137 @@
+{
+  "brandName": "KinFinds Press",
+  "tagline": "5-Chapter Playbooks Built for Calmer, Tidier Homes — Instant PDF + EPUB via Gumroad.",
+  "playbooks": [
+    {
+      "slug": "a-happier-cat-a-fresher-home",
+      "nicheSlug": "pet-cat-care",
+      "shortLabel": "Cat Care · 5 Ch.",
+      "brandName": "PurrFect Home Finds",
+      "category": "Cat Care & Pet Essentials",
+      "directoryUrl": "https://cats.kinfinds.com",
+      "pinterestUrl": "https://www.pinterest.com/purrfecthomefinds/",
+      "title": "A Happier Cat, a Fresher Home",
+      "subtitle": "Set up cat-friendly spaces, reduce litter-box odor, and build a calm two-minute grooming routine. Instant PDF + EPUB.",
+      "priceLabel": "$4.99",
+      "checkoutUrl": "https://kinfinds.gumroad.com/l/a-happier-cat-a-fresher-home",
+      "coverImage": "/playbooks/a-happier-cat-a-fresher-home/cover.jpg",
+      "chapters": [
+        "Set Up a Cat-Friendly Home",
+        "Make Litter Boxes Smell Less",
+        "Build a Two-Minute Grooming Routine",
+        "Feed for Health and Hydration",
+        "Keep Indoor Cats Active and Calm"
+      ],
+      "previewPages": [
+        "/playbooks/a-happier-cat-a-fresher-home/page-1.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-2.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-3.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-4.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-5.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-6.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-7.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-8.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-9.jpg",
+        "/playbooks/a-happier-cat-a-fresher-home/page-10.jpg"
+      ],
+      "aplusImages": {
+        "header": "/playbooks/a-happier-cat-a-fresher-home/header.jpg"
+      }
+    },
+    {
+      "slug": "the-calm-kitchen",
+      "nicheSlug": "kitchen-organization",
+      "shortLabel": "Kitchen · 5 Ch.",
+      "brandName": "TidyNest Kitchen Finds",
+      "category": "Kitchen & Pantry Organization",
+      "directoryUrl": "https://kitchen.kinfinds.com",
+      "pinterestUrl": "https://www.pinterest.com/tidynestkitchenfinds/",
+      "title": "The Calm Kitchen",
+      "subtitle": "Organize counters, cabinets, and pantry staples with simple systems built for busy cooks and small kitchens. Instant PDF + EPUB.",
+      "priceLabel": "$4.99",
+      "checkoutUrl": "https://kinfinds.gumroad.com/l/the-calm-kitchen",
+      "coverImage": "/playbooks/the-calm-kitchen/cover.jpg",
+      "chapters": [
+        "The Three-Zone Counter Reset",
+        "Reachable Everyday 30-Inch Cabinets",
+        "The First-Glance Pantry Grid",
+        "Fridge, Under-Sink & Drawer Flow",
+        "Simple Weekly Reset Routines"
+      ],
+      "previewPages": [
+        "/playbooks/the-calm-kitchen/page-1.jpg",
+        "/playbooks/the-calm-kitchen/page-2.jpg",
+        "/playbooks/the-calm-kitchen/page-3.jpg",
+        "/playbooks/the-calm-kitchen/page-4.jpg",
+        "/playbooks/the-calm-kitchen/page-5.jpg",
+        "/playbooks/the-calm-kitchen/page-6.jpg",
+        "/playbooks/the-calm-kitchen/page-7.jpg",
+        "/playbooks/the-calm-kitchen/page-8.jpg",
+        "/playbooks/the-calm-kitchen/page-9.jpg",
+        "/playbooks/the-calm-kitchen/page-10.jpg"
+      ],
+      "aplusImages": {
+        "header": "/playbooks/the-calm-kitchen/header.jpg"
+      }
+    },
+    {
+      "slug": "the-15-minute-calmdesk-reset",
+      "nicheSlug": "desk-organization",
+      "shortLabel": "Desk · 5 Ch.",
+      "brandName": "CalmDesk Studio Finds",
+      "category": "Home Office & Desk Organization",
+      "directoryUrl": "https://desk.kinfinds.com",
+      "pinterestUrl": "https://www.pinterest.com/calmdeskfinds/",
+      "title": "The 15-Minute CalmDesk Reset",
+      "subtitle": "A practical path to a calmer, more focused workspace—from neck-friendly monitor setup and hidden cables to modular drawers and daily reset routines. Instant PDF + EPUB.",
+      "priceLabel": "$4.99",
+      "checkoutUrl": "https://kinfinds.gumroad.com/l/the-15-minute-calmdesk-reset",
+      "coverImage": "/playbooks/the-15-minute-calmdesk-reset/cover.jpg",
+      "chapters": [
+        "Set Up a Neck-Friendly Monitor",
+        "Hide Cables Under the Desk",
+        "Zone Drawers with Modular Trays",
+        "Build a Comfortable Focus Zone",
+        "Practice the Five-Minute Reset"
+      ],
+      "previewPages": [
+        "/playbooks/the-15-minute-calmdesk-reset/page-1.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-2.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-3.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-4.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-5.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-6.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-7.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-8.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-9.jpg",
+        "/playbooks/the-15-minute-calmdesk-reset/page-10.jpg"
+      ],
+      "aplusImages": {
+        "header": "/playbooks/the-15-minute-calmdesk-reset/header.jpg"
+      }
+    }
+  ],
+  "directories": [
+    {
+      "slug": "pet-cat-care",
+      "brandName": "PurrFect Home Finds",
+      "url": "https://cats.kinfinds.com",
+      "productCount": 53,
+      "guideCount": 12
+    },
+    {
+      "slug": "kitchen-organization",
+      "brandName": "TidyNest Kitchen Finds",
+      "url": "https://kitchen.kinfinds.com",
+      "productCount": 56,
+      "guideCount": 6
+    },
+    {
+      "slug": "desk-organization",
+      "brandName": "CalmDesk Studio Finds",
+      "url": "https://desk.kinfinds.com",
+      "productCount": 54,
+      "guideCount": 9
+    }
+  ]
+}
