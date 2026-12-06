@@ -43,19 +43,14 @@ export default async function PlaybookPage({ params }: { params: Params }) {
           </Link>
           <div className="flex items-center gap-3">
             {book.previewPages.length > 0 && (
-              <a href="#peek-strip" className="hidden sm:inline text-xs font-bold text-stone-600 hover:text-stone-900">
-                10-Page Flipbook
+              <a
+                href="#peek-strip"
+                style={{ backgroundColor: softBg, color: softText, borderColor: softBorder }}
+                className="border text-xs font-extrabold px-3.5 py-2 rounded-full hover:opacity-85 transition whitespace-nowrap"
+              >
+                📖 Free 10-Page Sample
               </a>
             )}
-            <a
-              href={book.checkoutUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ backgroundColor: accent }}
-              className="text-white font-extrabold text-xs px-3.5 py-2 rounded-full hover:opacity-90 transition whitespace-nowrap"
-            >
-              Unlock {book.priceLabel} →
-            </a>
           </div>
         </div>
       </nav>
@@ -94,23 +89,23 @@ export default async function PlaybookPage({ params }: { params: Params }) {
               </li>
             </ul>
             <div className="flex flex-wrap items-center gap-3 pt-2">
+              {book.previewPages.length > 0 && (
+                <a
+                  href="#peek-strip"
+                  style={{ backgroundColor: accent }}
+                  className="inline-flex items-center gap-2 text-white font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-xl hover:opacity-90 transition shadow-sm"
+                >
+                  📖 Read First 10 Pages Free ↓
+                </a>
+              )}
               <a
                 href={book.checkoutUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{ backgroundColor: accent }}
-                className="inline-flex items-center gap-2 text-white font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-xl hover:opacity-90 transition shadow-sm"
+                className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-800 border border-[#E2D6C5] font-bold text-sm px-5 py-3.5 rounded-xl transition"
               >
-                Unlock Full Playbook — {book.priceLabel} →
+                Get Full Playbook ({book.priceLabel})
               </a>
-              {book.previewPages.length > 0 && (
-                <a
-                  href="#peek-strip"
-                  className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-stone-900 border border-[#E2D6C5] font-bold text-sm px-5 py-3.5 rounded-xl transition"
-                >
-                  📖 Flip 10 Pages Free
-                </a>
-              )}
             </div>
           </div>
 
