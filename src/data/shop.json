@@ -13,7 +13,7 @@
       "title": "A Happier Cat, a Fresher Home",
       "subtitle": "Set up cat-friendly spaces, reduce litter-box odor, and build a calm two-minute grooming routine. Instant PDF + EPUB.",
       "priceLabel": "$4.99",
-      "checkoutUrl": "https://kinfinds.gumroad.com/l/a-happier-cat-a-fresher-home",
+      "checkoutUrl": "https://kinfinds.gumroad.com/l/a-happier-cat-a-fresher-home?wanted=true",
       "coverImage": "/playbooks/a-happier-cat-a-fresher-home/cover.jpg",
       "chapters": [
         "Set Up a Cat-Friendly Home",
@@ -49,7 +49,7 @@
       "title": "The Calm Kitchen",
       "subtitle": "Organize counters, cabinets, and pantry staples with simple systems built for busy cooks and small kitchens. Instant PDF + EPUB.",
       "priceLabel": "$4.99",
-      "checkoutUrl": "https://kinfinds.gumroad.com/l/the-calm-kitchen",
+      "checkoutUrl": "https://kinfinds.gumroad.com/l/the-calm-kitchen?wanted=true",
       "coverImage": "/playbooks/the-calm-kitchen/cover.jpg",
       "chapters": [
         "The Three-Zone Counter Reset",
@@ -85,7 +85,7 @@
       "title": "The 15-Minute CalmDesk Reset",
       "subtitle": "A practical path to a calmer, more focused workspace—from neck-friendly monitor setup and hidden cables to modular drawers and daily reset routines. Instant PDF + EPUB.",
       "priceLabel": "$4.99",
-      "checkoutUrl": "https://kinfinds.gumroad.com/l/the-15-minute-calmdesk-reset",
+      "checkoutUrl": "https://kinfinds.gumroad.com/l/the-15-minute-calmdesk-reset?wanted=true",
       "coverImage": "/playbooks/the-15-minute-calmdesk-reset/cover.jpg",
       "chapters": [
         "Set Up a Neck-Friendly Monitor",
@@ -132,6 +132,55 @@
       "url": "https://desk.kinfinds.com",
       "productCount": 54,
       "guideCount": 9
+    },
+    {
+      "slug": "closet-organization",
+      "brandName": "NeatCloset Finds",
+      "url": "https://closet.kinfinds.com",
+      "productCount": 52,
+      "guideCount": 3
+    },
+    {
+      "slug": "bathroom-organization",
+      "brandName": "FreshVanity Finds",
+      "url": "https://bath.kinfinds.com",
+      "productCount": 50,
+      "guideCount": 3
+    },
+    {
+      "slug": "cozy-bedroom",
+      "brandName": "SoftNest Bedroom Finds",
+      "url": "https://bedroom.kinfinds.com",
+      "productCount": 53,
+      "guideCount": 3
+    },
+    {
+      "slug": "coffee-tea-station",
+      "brandName": "BrewCorner Finds",
+      "url": "https://coffee.kinfinds.com",
+      "productCount": 55,
+      "guideCount": 3
+    },
+    {
+      "slug": "dog-care",
+      "brandName": "HappyPaws Home Finds",
+      "url": "https://dogs.kinfinds.com",
+      "productCount": 43,
+      "guideCount": 3
+    },
+    {
+      "slug": "small-apartment",
+      "brandName": "TinyNest Living Finds",
+      "url": "https://apartment.kinfinds.com",
+      "productCount": 46,
+      "guideCount": 3
+    },
+    {
+      "slug": "laundry-cleaning",
+      "brandName": "FreshLaundry Finds",
+      "url": "https://laundry.kinfinds.com",
+      "productCount": 49,
+      "guideCount": 3
     }
   ]
 }
