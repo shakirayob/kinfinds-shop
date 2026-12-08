@@ -123,64 +123,78 @@
       "slug": "kitchen-organization",
       "brandName": "TidyNest Kitchen Finds",
       "url": "https://kitchen.kinfinds.com",
-      "productCount": 56,
+      "productCount": 45,
       "guideCount": 6
     },
     {
       "slug": "desk-organization",
       "brandName": "CalmDesk Studio Finds",
       "url": "https://desk.kinfinds.com",
-      "productCount": 54,
+      "productCount": 45,
       "guideCount": 9
     },
     {
       "slug": "closet-organization",
       "brandName": "NeatCloset Finds",
       "url": "https://closet.kinfinds.com",
-      "productCount": 52,
-      "guideCount": 3
+      "productCount": 45,
+      "guideCount": 7
     },
     {
       "slug": "bathroom-organization",
       "brandName": "FreshVanity Finds",
       "url": "https://bath.kinfinds.com",
-      "productCount": 50,
-      "guideCount": 3
+      "productCount": 45,
+      "guideCount": 6
     },
     {
       "slug": "cozy-bedroom",
       "brandName": "SoftNest Bedroom Finds",
       "url": "https://bedroom.kinfinds.com",
-      "productCount": 53,
-      "guideCount": 3
+      "productCount": 45,
+      "guideCount": 8
     },
     {
       "slug": "coffee-tea-station",
       "brandName": "BrewCorner Finds",
       "url": "https://coffee.kinfinds.com",
-      "productCount": 55,
-      "guideCount": 3
+      "productCount": 45,
+      "guideCount": 7
     },
     {
       "slug": "dog-care",
       "brandName": "HappyPaws Home Finds",
       "url": "https://dogs.kinfinds.com",
-      "productCount": 43,
-      "guideCount": 3
+      "productCount": 45,
+      "guideCount": 7
     },
     {
       "slug": "small-apartment",
       "brandName": "TinyNest Living Finds",
       "url": "https://apartment.kinfinds.com",
-      "productCount": 46,
-      "guideCount": 3
+      "productCount": 45,
+      "guideCount": 8
     },
     {
       "slug": "laundry-cleaning",
       "brandName": "FreshLaundry Finds",
       "url": "https://laundry.kinfinds.com",
-      "productCount": 49,
-      "guideCount": 3
+      "productCount": 45,
+      "guideCount": 6
+    },
+    {
+      "slug": "outdoor-camping",
+      "brandName": "TrailNest Camp Finds",
+      "url": "https://camping.kinfinds.com",
+      "productCount": 45,
+      "guideCount": 7
+    },
+    {
+      "slug": "meal-prep-lunchbox",
+      "brandName": "FreshPrep Kitchen Finds",
+      "url": "https://mealprep.kinfinds.com",
+      "productCount": 45,
+      "guideCount": 6
     }
   ]
 }
